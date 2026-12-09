@@ -43,15 +43,6 @@ Per case, with n = usable items (weight <= W, value > 0):
   suite 0.16 s locally against a 1.5-1.6 s cap.
 - Two runs of p1-practice are byte-identical.
 
-## Before submission (not done here)
+## Submission status
 
-- `grade-local` needs Docker (not installed on this machine) or a
-  host python3.13 (only 3.12 here) — see report for the exact failures.
-- Create the submission repo: either run the kit's `init` in this
-  directory while it is empty (source-bundle path; it adds the LICENSE),
-  or add a MIT LICENSE + `.makefun/owner.json` (`{"wallet":
-  "2mPqXJMFkCd63kjkbWKzdUeTS67pxUMwggwfKq23arP9"}`) and commit + push
-  to GitHub (GitHub login still to be confirmed).
-- Bundle transcripts with the kit CLI (this build was done by a Muse
-  subagent; the top-level agent must attach the Muse usage rows and
-  bundle/submit — a subagent cannot do that itself).
+Repository pushed to Enowsh/knapsack-blitz-fastest-solver.
